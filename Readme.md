@@ -881,7 +881,7 @@ for (int i = 0; i < n; i++)
 ## 👨‍💻 Author
 
 > **Người biên soạn:** Nguyễn Ngọc Bình  
-> **Email:** binhngoc.dev@gmail.com  
+> **Email:** binhnguyenngoc.it@gmail.com  
 > **GitHub:** [@ngocbinh15](https://github.com/ngocbinh15)  
 > **Cập nhật lần cuối:** 09/2025
 
